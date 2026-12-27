@@ -6,8 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": HeroSMP-HRL.aternos.me",
+    "port": 50433
+  
     "version": "",
     "try-creative": false
   },
